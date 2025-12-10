@@ -1,0 +1,11 @@
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# SQLite DB file (local)
+backend/employees.db
+
+# Editor / system files
+.vscode/
+.DS_Store
