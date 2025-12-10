@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Employee Manager</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Employee Manager</h1>
+
+      <form id="employee-form">
+        <input type="hidden" id="emp-id" />
+        <div class="row">
+          <input id="name" placeholder="Name" required />
+          <input id="role" placeholder="Role" required />
+          <input id="salary" placeholder="Salary" type="number" required />
+          <button id="save-btn" type="submit">Save</button>
+          <button id="cancel-btn" type="button" class="secondary">
+            Cancel
+          </button>
+        </div>
+      </form>
+
+      <div id="message" class="message"></div>
+
+      <div class="list">
+        <table id="emp-table">
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Role</th>
+              <th>Salary</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
